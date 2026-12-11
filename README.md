@@ -1,6 +1,6 @@
 ### Nice to meet you! 👋
 
-I'm a UK-based Software Engineer with 5+ years of experience building high-impact web applications across fintech and retail media
+I'm a UK-based Software Engineer with 6+ years of experience building high-impact web applications across fintech and retail media
 
 I enjoy creating fast, accessible, and intuitive user experiences, with a strong focus on frontend architecture, performance, analytics, and user-centred product delivery.
 
